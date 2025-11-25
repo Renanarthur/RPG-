@@ -127,7 +127,7 @@ class PersonagemComInventario(Personagem):
 # Questão 17 
     def usar_pocao(self, pocao):
         self.vida += pocao.valor_cura
-        max_vida = 100  # Supondo vida máxima padrão
+        max_vida = 100  
         if self.vida > max_vida:
             self.vida = max_vida
         if pocao in self.inventario.itens:
@@ -262,3 +262,4 @@ class BatalhaEquipe:
             print("Equipe 1 venceu a batalha!")
         else:
             print("Equipe 2 venceu a batalha!")
+
